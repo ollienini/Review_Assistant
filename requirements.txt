@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+chromadb
+python-dotenv
+openai
+python-multipart
+requests
+dashscope
+pyaudio
